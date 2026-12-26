@@ -1,4 +1,7 @@
 # JSON Tools
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 https://json.mikukko.com
 
 一个简洁的在线 JSON 工具，支持格式化、压缩、转义等常用操作。
